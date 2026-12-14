@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connecting Instagram | Mic Drop Daily</title></head>
+<body style="font:16px system-ui,sans-serif;padding:40px;background:#0b0b0e;color:#eee">
+<p id="m">Connecting Instagram to Mic Drop Daily Publisher...</p>
+<script>
+var q = location.search;
+if (q.indexOf("code=") > -1 || q.indexOf("error=") > -1) {
+  location.replace("http://127.0.0.1:53683/callback" + q);
+} else {
+  document.getElementById("m").textContent = "This page completes the Instagram login for Mic Drop Daily Publisher, our private posting tool. There is nothing to do here.";
+}
+</script></body></html>
